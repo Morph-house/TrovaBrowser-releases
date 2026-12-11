@@ -36,3 +36,4 @@
 - 광고 차단은 트로바 안에서 연 페이지에만 적용됩니다. 다른 앱이나 기기 전체의 광고는 막지 않습니다.
 - 구글 정책상 앱에 들어 있는 브라우저(WebView)에서는 구글 계정 로그인이 막힐 수 있습니다.
 - Yddrasil 요정 시리즈의 앱입니다.
+- [개인정보 처리방침](https://morph-house-github-io.pages.dev/privacy.html#trova)
